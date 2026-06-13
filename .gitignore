@@ -1,0 +1,33 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Build and package output
+bin/
+obj/
+dist/
+build/
+out/
+target/
+coverage/
+
+# Editor folders
+.idea/
+.vscode/
+
+# Dependency folders
+node_modules/
+vendor/
+.venv/
+venv/
+
